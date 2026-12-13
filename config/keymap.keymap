@@ -39,11 +39,11 @@
 
         layer_1 {
             bindings = <
-&trans  &trans        &trans        &trans     &trans  &trans                          &trans  &trans     &trans     &trans  &trans  &trans
-&trans  &out OUT_USB  &out OUT_BLE  &trans     &trans  &trans                          &trans  &trans     &trans     &trans  &trans  &trans
-&trans  &bt BT_SEL 0  &bt BT_SEL 1  &trans     &trans  &trans  &bt BT_CLR_ALL  &trans  &trans  &mkp LCLK  &mkp RCLK  &trans  &trans  &trans
-&trans  &kp B         &trans        &trans     &trans  &trans  &trans          &trans  &trans  &trans     &trans     &trans  &trans  &trans
-&trans  &kp A         &trans        &trans     &trans  &trans  &trans          &trans  &trans  &trans     &trans     &trans  &trans  &trans
+&trans  &trans        &trans        &trans     &trans  &trans                          &trans         &trans          &trans          &trans             &trans           &trans
+&trans  &out OUT_USB  &out OUT_BLE  &trans     &trans  &trans                          &kp HOME       &kp END         &trans          &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &trans
+&trans  &bt BT_SEL 0  &bt BT_SEL 1  &trans     &trans  &trans  &trans          &trans  &kp PAGE_UP    &mkp LCLK       &kp UP_ARROW    &mkp RCLK          &trans           &trans
+&trans  &trans        &trans        &trans     &trans  &trans  &bt BT_CLR_ALL  &trans  &kp PAGE_DOWN  &kp LEFT_ARROW  &kp DOWN_ARROW  &trans             &trans           &trans
+&trans  &trans        &trans        &trans     &trans  &trans  &trans          &trans  &trans         &trans          &trans          &trans             &trans           &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
