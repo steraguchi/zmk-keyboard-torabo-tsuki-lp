@@ -8,9 +8,26 @@
 #include <behaviors/hires_dial.dtsi>
 #endif
 
+&lt { quick-tap-ms = <200>; };
+
+&mt {
+    quick-tap-ms = <200>;
+    flavor = "balanced";
+};
+
 / {
     combos {
         compatible = "zmk,combos";
+
+        mb1 {
+            bindings = <&mkp MB1>;
+            key-positions = <33 34>;
+        };
+
+        mb2 {
+            bindings = <&mkp MB2>;
+            key-positions = <34 35>;
+        };
 
         bt_clear {
             bindings = <&bt BT_CLR>;
