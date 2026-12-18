@@ -17,7 +17,7 @@
         <&zip_temp_layer 2 2000>;
 
     scroller {
-        layers = <2>;
+        layers = <3>;
         input-processors = <&zip_xy_to_scroll_mapper>;
     };
 
